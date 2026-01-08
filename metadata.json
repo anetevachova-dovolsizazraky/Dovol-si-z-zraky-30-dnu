@@ -1,0 +1,7 @@
+{
+  "name": "Aneta: Digitální Dvojče & Zázraky",
+  "description": "30-denní transformativní program založený na knize 'Zázraky'. Obsahuje afirmace, meditace a kvantové programování mysli s digitálním dvojčetem Anety.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
